@@ -18,4 +18,6 @@ source code: https://github.com/cfrankb/monstics/tree/master/src/msdos/games
 
 ##### Runtime V2
 
+online runtime: https://cfrankb.com/games/ems/20250114/cs4v2.html
+
 source code: https://github.com/cfrankb/cs4-runtime-sdl
